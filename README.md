@@ -18,4 +18,17 @@ I work on both sides of security: testing web applications and networks for weak
 - **Monitoring:** Wazuh, MISP, TheHive, Kaspersky EDR and SIEM, MITRE ATT&CK
 - **Building:** Python, TypeScript, React, Flutter, Docker, Kubernetes, Linux
 
-16 Kaspersky professional certifications. Top 2% on TryHackMe. Working towards HTB CPTS.
+## Certifications
+
+17 Kaspersky technical certifications (15 Certified Professional, 2 System Engineer), earned between 2024 and 2026.
+
+- **Detection and response:** KATA Investigation, Anti Targeted Attack Administration, KUMA Administration, Next EDR Foundations, Next EDR Optimum
+- **Endpoint and server:** Endpoint Security and Management, Endpoint Security for Linux, Endpoint Security Encryption, Endpoint Security Cloud, Security for Windows Server
+- **Security Center:** Systems Management, Scaling, Managed Services Providers
+- **Cloud, mail and fraud:** Hybrid Cloud Security (Virtualization), Container Security, Secure Mail Gateway, Fraud Prevention
+
+Working towards HTB CPTS.
+
+## TryHackMe
+
+Top 2% ranking. Paths completed: Jr Penetration Tester, Cyber Security 101 and Pre Security.
